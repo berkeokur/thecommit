@@ -1,5 +1,5 @@
 {
-  "stamp": 1795903239,
+  "stamp": 1795989658,
   "source": "finance.yahoo.com",
   "items": [
     {
@@ -26,9 +26,9 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 59300.89,
-      "change": -0.94,
-      "time": 1795903234
+      "price": 59471.78,
+      "change": 0.25,
+      "time": 1795989652
     },
     {
       "symbol": "NVDA",
