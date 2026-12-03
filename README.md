@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://berkeokur.github.io/thecommit/">
-    <img src=".github/readme/x-header.png" alt="The Commit: AI, chips, security, platforms and the world on page 8. A new issue every Monday and Thursday." width="100%">
+    <img src=".github/readme/x-header.png" alt="The Commit: AI, chips, security, platforms and the world on page 10. A new issue every Saturday." width="100%">
   </a>
 </p>
 
 <p align="center">
-  <b>Technology news, explained in plain language. Eight pages, twice a week. Free.</b>
+  <b>Technology news, explained in plain language. Ten pages, every Saturday. Free.</b>
 </p>
 
 <p align="center">
@@ -16,28 +16,30 @@
 
 ## What it is
 
-**The Commit** is a small technology newspaper that comes out every **Monday and Thursday**. Each issue is eight A4 pages: something you can read in 12 to 15 minutes, on screen or printed and folded on the kitchen table.
+**The Commit** is a small technology newspaper that comes out every **Saturday at 10:00 Europe/Rome**. Each issue is ten A4 pages: something you can read in about 15 to 17 minutes, on screen or printed and folded on the kitchen table.
 
-It covers AI, the big products and platforms, security and privacy, regulation, what companies are actually doing, and technology beyond Silicon Valley. There is a full page on **AI**, with the week's news and the new models worth knowing about, and a full page on **semiconductors**: memory, new factories, lithography, Chinese chipmaking, advanced packaging. The last page is a short briefing on the world outside tech.
+It covers AI, the big products and platforms, security and privacy, regulation, what companies are actually doing, and technology beyond Silicon Valley. There is a full page on **AI**, explaining the week's most consequential development, and a full page on **semiconductors**: memory, new factories, lithography, Chinese chipmaking, advanced packaging. The last page is a short briefing on the world outside tech.
 
-Every issue also has a **GitHub edition**: two pages on the open-source projects people are starring this week, each explained in a sentence anyone can follow, plus two longer looks at the most interesting ones.
+Every issue also has a **GitHub edition**: two pages on the open-source projects people are starring this week, six practical tools explained for home tinkerers and power users, plus Model watch with new lab releases and trending open models.
 
 <p align="center">
-  <img src=".github/readme/og-card.png" alt="The Commit link card: technology news, explained in plain language. Eight pages, twice a week." width="80%">
+  <img src=".github/readme/og-card.png" alt="The Commit link card: technology news, explained in plain language. Ten pages, every Saturday." width="80%">
 </p>
 
 ## Inside an issue
 
 | Page | Section | What you get |
 |:---:|---|---|
-| 1 | **Lead** | The story that matters most, explained: what changed, the evidence, why it matters |
-| 2 | **Tech** | The cover story in full and four short radar items |
-| 3 | **AI** | The week's main AI story and Model watch: new models from the labs and trending on Hugging Face, with size and capability icons |
-| 4 | **Chips** | Fabs, memory, lithography, packaging, and how close any of it is to real production |
-| 5 | **Explainer** | One idea taken apart slowly, plus a byte-sized joke |
-| 6–7 | **Companies** | Eight company moves, with the evidence, and a markets panel (numbers only, no advice) |
-| 8 | **World** | Six briefs from beyond tech |
-| web | **GitHub** | 8 repos in dedicated sections, four per page |
+| 1 | **Cover** | The week’s main story and pointers into the issue |
+| 2 | **Lead & radar** | The main development and four short items |
+| 3 | **AI** | The week’s main AI story, explained |
+| 4 | **Semiconductors** | Global chip industry and supply chains |
+| 5 | **Security & digital life** | Security, privacy, products and platforms |
+| 6 | **Explainer** | One question, answered clearly |
+| 7 | **Weekly feature** | A developing story, examined |
+| 8–9 | **Companies & markets** | Company actions and market figures |
+| 10 | **World** | Six consequential world developments |
+| web | **GitHub** | Six power-user repositories and Model watch |
 
 <p align="center">
   <img src=".github/readme/issue-pages.png" alt="All eight pages of issue 001 and the two pages of its GitHub edition, side by side" width="100%">
@@ -49,10 +51,10 @@ Every issue also has a **GitHub edition**: two pages on the open-source projects
       <img src=".github/readme/story-poster.png" alt="Each issue as a git log: lead, tech, chips, explainer, companies, markets, world, github" width="100%">
     </td>
     <td width="50%" valign="top">
-      <img src=".github/readme/github-card.png" alt="The Commit GitHub edition: 8 repositories explained, four per page" width="100%">
+      <img src=".github/readme/github-card.png" alt="The Commit GitHub edition: 6 power-user repositories and Model watch" width="100%">
       <br><br>
       <h3>The GitHub edition</h3>
-      <p>GitHub's trending page tells you <i>what</i> is popular, but rarely what a project does or who it is for. The GitHub edition covers eight trending repositories across two pages, with four dedicated sections per page. Each gets its exact stars and gains and a 75–90-word explanation: what it does, who it helps, what makes its approach distinctive, and what its documentation says about limitations.</p>
+      <p>GitHub's trending page tells you <i>what</i> is popular, but rarely what a project does or who it is for. The GitHub edition covers six repositories for home tinkerers and power users across two pages, alongside Model watch. Each gets its exact stars and gains and a 75–90-word explanation: what it does, who it helps, what makes its approach distinctive, and what its documentation says about limitations.</p>
       <p>Every repository name links straight to GitHub.</p>
     </td>
   </tr>
