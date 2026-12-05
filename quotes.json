@@ -1,5 +1,5 @@
 {
-  "stamp": 1796421652,
+  "stamp": 1796508012,
   "source": "finance.yahoo.com",
   "items": [
     {
@@ -14,7 +14,7 @@
       "name": "Nasdaq",
       "price": 24186.78,
       "change": -2.37,
-      "time": 1796421649
+      "time": 1796422559
     },
     {
       "symbol": "STOXX50E",
@@ -26,9 +26,9 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47934.8,
-      "change": -9.15,
-      "time": 1796421645
+      "price": 43615.78,
+      "change": -3.97,
+      "time": 1796508009
     },
     {
       "symbol": "NVDA",
@@ -98,7 +98,7 @@
       "name": "AMD",
       "price": 451.14,
       "change": -8.02,
-      "time": 1796418000
+      "time": 1796418001
     },
     {
       "symbol": "ASML",
