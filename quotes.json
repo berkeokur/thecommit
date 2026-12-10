@@ -1,174 +1,174 @@
 {
-  "stamp": 1796853616,
+  "stamp": 1796940016,
   "source": "finance.yahoo.com",
   "items": [
     {
       "symbol": "GSPC",
       "name": "S&P 500",
-      "price": 7258.07,
-      "change": 0.01,
-      "time": 1796853162
+      "price": 7046.57,
+      "change": -2.91,
+      "time": 1796938007
     },
     {
       "symbol": "IXIC",
       "name": "Nasdaq",
-      "price": 24063.38,
-      "change": 0.16,
-      "time": 1796853616
+      "price": 23334.34,
+      "change": -3.03,
+      "time": 1796940013
     },
     {
       "symbol": "STOXX50E",
       "name": "Euro Stoxx 50",
-      "price": 6210.3,
-      "change": 0.59,
-      "time": 1796835600
+      "price": 6120.96,
+      "change": -1.44,
+      "time": 1796922000
     },
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 50002.95,
-      "change": 5.73,
-      "time": 1796853614
+      "price": 47335.35,
+      "change": -6.13,
+      "time": 1796940011
     },
     {
       "symbol": "NVDA",
       "name": "Nvidia",
-      "price": 132.82,
-      "change": 2.28,
-      "time": 1796850001
+      "price": 125.57,
+      "change": -5.46,
+      "time": 1796936400
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
-      "price": 352.27,
-      "change": -0.5,
-      "time": 1796850001
+      "price": 341.43,
+      "change": -3.08,
+      "time": 1796936401
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
-      "price": 457.89,
-      "change": -3.98,
-      "time": 1796850001
+      "price": 441.6,
+      "change": -3.56,
+      "time": 1796936401
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
-      "price": 282.54,
-      "change": -0.71,
-      "time": 1796850001
+      "price": 271.98,
+      "change": -3.74,
+      "time": 1796936401
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
-      "price": 257.55,
-      "change": -0.72,
-      "time": 1796850001
+      "price": 249.89,
+      "change": -2.97,
+      "time": 1796936400
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": 651.17,
-      "change": -1.43,
-      "time": 1796850001
+      "price": 649.34,
+      "change": -0.28,
+      "time": 1796936401
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
-      "price": 349.02,
-      "change": -4.3,
-      "time": 1796850000
+      "price": 347.87,
+      "change": -0.33,
+      "time": 1796936400
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 316.37,
-      "change": 1.39,
-      "time": 1796850001
+      "price": 322.66,
+      "change": 1.99,
+      "time": 1796936401
     },
     {
       "symbol": "TSM",
       "name": "TSMC",
-      "price": 341.43,
-      "change": 1.12,
-      "time": 1796850002
+      "price": 324.26,
+      "change": -4.73,
+      "time": 1796936402
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 437.85,
-      "change": 4.51,
-      "time": 1796850001
+      "price": 407.45,
+      "change": -6.94,
+      "time": 1796936401
     },
     {
       "symbol": "ASML",
       "name": "ASML",
-      "price": 1309.24,
-      "change": -1.53,
-      "time": 1796850001
+      "price": 1247.01,
+      "change": -4.75,
+      "time": 1796936401
     },
     {
       "symbol": "NFLX",
       "name": "Netflix",
-      "price": 59.94,
-      "change": 0.81,
-      "time": 1796850001
+      "price": 59.99,
+      "change": 0.08,
+      "time": 1796936400
     },
     {
       "symbol": "ORCL",
       "name": "Oracle",
-      "price": 99.35,
-      "change": 2.23,
-      "time": 1796850264
+      "price": 96.76,
+      "change": -2.61,
+      "time": 1796936636
     },
     {
       "symbol": "INTC",
       "name": "Intel",
-      "price": 57.55,
-      "change": 3.97,
-      "time": 1796850001
+      "price": 53.28,
+      "change": -7.42,
+      "time": 1796936401
     },
     {
       "symbol": "PLTR",
       "name": "Palantir",
-      "price": 188.41,
-      "change": 2.16,
-      "time": 1796850000
+      "price": 180.87,
+      "change": -4.0,
+      "time": 1796936400
     },
     {
       "symbol": "CRM",
       "name": "Salesforce",
-      "price": 174.77,
-      "change": -4.7,
-      "time": 1796850002
+      "price": 169.42,
+      "change": -3.06,
+      "time": 1796936402
     },
     {
       "symbol": "SAP",
       "name": "SAP",
-      "price": 207.5,
-      "change": -0.75,
-      "time": 1796850002
+      "price": 199.28,
+      "change": -3.96,
+      "time": 1796936402
     },
     {
       "symbol": "ARM",
       "name": "Arm",
-      "price": 161.14,
-      "change": 5.03,
-      "time": 1796850001
+      "price": 152.12,
+      "change": -5.6,
+      "time": 1796936401
     },
     {
       "symbol": "SMCI",
       "name": "Supermicro",
-      "price": 23.87,
-      "change": 6.85,
-      "time": 1796850001
+      "price": 22.37,
+      "change": -6.28,
+      "time": 1796936400
     },
     {
       "symbol": "COIN",
       "name": "Coinbase",
-      "price": 107.39,
-      "change": 8.84,
-      "time": 1796850001
+      "price": 100.59,
+      "change": -6.33,
+      "time": 1796936401
     }
   ]
 }
