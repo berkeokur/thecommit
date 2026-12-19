@@ -1,5 +1,5 @@
 {
-  "stamp": 1797631216,
+  "stamp": 1797717616,
   "source": "finance.yahoo.com",
   "items": [
     {
@@ -14,7 +14,7 @@
       "name": "Nasdaq",
       "price": 24888.18,
       "change": 1.92,
-      "time": 1797631215
+      "time": 1797632159
     },
     {
       "symbol": "STOXX50E",
@@ -26,9 +26,9 @@
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 45992.23,
-      "change": 2.73,
-      "time": 1797631210
+      "price": 47168.75,
+      "change": 3.21,
+      "time": 1797717610
     },
     {
       "symbol": "NVDA",
